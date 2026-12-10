@@ -1,0 +1,3 @@
+health {"version":"23.0.0","service":"running","database":"not_configured","ready":false,"expectedCollectors":14,"registeredCollectors":null}
+ranking benchmark {'frames': '48', 'meanMs': '9.58'}
+domains 11 overflow False errors []

@@ -1,0 +1,10 @@
+{
+  "mode": "isolated actual module imports, real local historical API responses and unavailable-source fixtures, software 3D; not whole application navigation",
+  "domains": 11,
+  "mobileOverflow": false,
+  "pageErrors": [],
+  "rankDraw": {
+    "frames": "48",
+    "meanMs": "9.58"
+  }
+}

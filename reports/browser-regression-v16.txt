@@ -1,0 +1,71 @@
+Zoom checks passed
+City initial failure state passed
+Demo and clear checks passed
+Synthetic and mobile checks passed
+{
+  "mode": "isolated Chromium / software; external service failure and synthetic success fixtures",
+  "zoom": {
+    "Kenya": {
+      "mode": "Software sphere",
+      "frames": 2,
+      "samples": 2,
+      "meanMs": 64.40000000002328,
+      "p95Ms": 91.30000000004657,
+      "world": 0,
+      "zoom": 7.307667480923121,
+      "targetZoom": 7.307667480923121,
+      "flight": false,
+      "scene": {
+        "samples": 2,
+        "meanMs": 64.40000000002328,
+        "p95Ms": 91.30000000004657
+      }
+    },
+    "Kazakhstan": {
+      "mode": "Software sphere",
+      "frames": 3,
+      "samples": 3,
+      "meanMs": 53.63333333334109,
+      "p95Ms": 91.30000000004657,
+      "world": 0,
+      "zoom": 2.9657912386311738,
+      "targetZoom": 2.9657912386311738,
+      "flight": false,
+      "scene": {
+        "samples": 3,
+        "meanMs": 53.63333333334109,
+        "p95Ms": 91.30000000004657
+      }
+    },
+    "Rwanda": {
+      "mode": "Software sphere",
+      "frames": 4,
+      "samples": 4,
+      "meanMs": 47.375,
+      "p95Ms": 91.30000000004657,
+      "world": 0,
+      "zoom": 30.84340589093541,
+      "targetZoom": 30.84340589093541,
+      "flight": false,
+      "scene": {
+        "samples": 4,
+        "meanMs": 47.375,
+        "p95Ms": 91.30000000004657
+      }
+    }
+  },
+  "checks": [
+    "country approach changes scale",
+    "reset to globe",
+    "country-to-city automatic retrieval",
+    "visible source failure",
+    "explicit demo",
+    "road follow",
+    "synthetic map success",
+    "terrain integration",
+    "stale scene isolation",
+    "mobile width",
+    "16 destinations desktop/mobile",
+    "no JavaScript exceptions"
+  ]
+}

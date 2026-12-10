@@ -1,0 +1,102 @@
+
+> bh-world-engine@26.0.0 verify:providers
+> node --env-file-if-exists=.env scripts/verify-providers.mjs
+
+.env not found. Continuing without it.
+{
+  "checkedAt": "2026-12-10T14:16:40.778Z",
+  "verified": 0,
+  "total": 8,
+  "rows": [
+    {
+      "id": "world-bank",
+      "name": "World Bank",
+      "source": "https://api.worldbank.org/v2/country/RWA/indicator/SP.POP.TOTL?format=json&mrnev=1",
+      "status": "unavailable",
+      "checkedAt": "2026-12-10T14:16:13.312Z",
+      "durationMs": 5098,
+      "reason": "dns_resolution_failed",
+      "httpStatus": null
+    },
+    {
+      "id": "usgs",
+      "name": "USGS earthquakes",
+      "source": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
+      "status": "unavailable",
+      "checkedAt": "2026-12-10T14:16:18.625Z",
+      "durationMs": 10410,
+      "reason": "dns_resolution_failed",
+      "httpStatus": null
+    },
+    {
+      "id": "gbif",
+      "name": "GBIF biodiversity",
+      "source": "https://api.gbif.org/v1/occurrence/search?limit=0",
+      "status": "unavailable",
+      "checkedAt": "2026-12-10T14:16:18.626Z",
+      "durationMs": 10411,
+      "reason": "dns_resolution_failed",
+      "httpStatus": null
+    },
+    {
+      "id": "eonet",
+      "name": "NASA natural events",
+      "source": "https://eonet.gsfc.nasa.gov/api/v3/events?limit=5",
+      "status": "unavailable",
+      "checkedAt": "2026-12-10T14:16:28.963Z",
+      "durationMs": 10337,
+      "reason": "dns_resolution_failed",
+      "httpStatus": null
+    },
+    {
+      "id": "noaa",
+      "name": "NOAA space weather",
+      "source": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json",
+      "status": "unavailable",
+      "checkedAt": "2026-12-10T14:16:30.456Z",
+      "durationMs": 11830,
+      "reason": "timeout",
+      "httpStatus": null
+    },
+    {
+      "id": "hn",
+      "name": "Hacker News",
+      "source": "https://hacker-news.firebaseio.com/v0/topstories.json",
+      "status": "unavailable",
+      "checkedAt": "2026-12-10T14:16:28.964Z",
+      "durationMs": 10338,
+      "reason": "dns_resolution_failed",
+      "httpStatus": null
+    },
+    {
+      "id": "tvmaze",
+      "name": "TVMaze",
+      "source": "https://api.tvmaze.com/shows/1",
+      "status": "unavailable",
+      "checkedAt": "2026-12-10T14:16:40.778Z",
+      "durationMs": 10322,
+      "reason": "dns_resolution_failed",
+      "httpStatus": null
+    },
+    {
+      "id": "nobel",
+      "name": "Nobel Prize",
+      "source": "https://api.nobelprize.org/v1/laureate.json",
+      "status": "unavailable",
+      "checkedAt": "2026-12-10T14:16:39.278Z",
+      "durationMs": 8822,
+      "reason": "dns_resolution_failed",
+      "httpStatus": null
+    }
+  ],
+  "network": {
+    "nodeVersion": "22.16.0",
+    "dnsFailures": 7,
+    "proxyConfigured": false,
+    "proxySupported": false,
+    "proxyEnabled": false,
+    "status": "partial_dns_failure",
+    "advice": "Inspect each provider result; a successful endpoint response is not proof of successful archival."
+  },
+  "note": "Fresh direct HTTPS requests; no cached or fabricated records. Success validates this endpoint response only, not all provider APIs or collection jobs."
+}

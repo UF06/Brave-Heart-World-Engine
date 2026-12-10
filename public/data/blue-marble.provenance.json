@@ -1,0 +1,12 @@
+{
+  "provider": "NASA Earth Observatory",
+  "dataset": "Blue Marble: Next Generation",
+  "source_url": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/",
+  "source_imagery_year": 2004,
+  "exact_composite_month": null,
+  "original_collection_timestamp": null,
+  "asset_origin": "Matplotlib Basemap bundled bmng.jpg (5400 x 2700)",
+  "local_processing": "Resized to 4096 x 2048, JPEG encoding",
+  "is_live": false,
+  "rendering_note": "Spherical projection and lighting are illustrative; no live clouds, sunlight, terrain elevation or weather implied."
+}

@@ -1,0 +1,93 @@
+{
+  "mode": "isolated Chromium; WebGL software accelerator if enabled; network unavailable fixtures",
+  "scales": [
+    {
+      "frames": 9,
+      "lastDraw": 6.5,
+      "objects": 175,
+      "mode": "Earth data",
+      "backend": "software",
+      "body": null,
+      "placeMode": false,
+      "journey": false,
+      "meanDraw": 5.455555555617644
+    },
+    {
+      "frames": 11,
+      "lastDraw": 1.599999999627471,
+      "objects": 9,
+      "mode": "Solar system",
+      "backend": "software",
+      "body": null,
+      "placeMode": false,
+      "journey": false,
+      "meanDraw": 4.809090909124776
+    },
+    {
+      "frames": 13,
+      "lastDraw": 1,
+      "objects": 5,
+      "mode": "Stellar space",
+      "backend": "software",
+      "body": null,
+      "placeMode": false,
+      "journey": false,
+      "meanDraw": 4.238461538504523
+    },
+    {
+      "frames": 15,
+      "lastDraw": 22.59999999962747,
+      "objects": 3,
+      "mode": "Milky Way",
+      "backend": "software",
+      "body": null,
+      "placeMode": false,
+      "journey": false,
+      "meanDraw": 7.8
+    },
+    {
+      "frames": 17,
+      "lastDraw": 3.7000000001862645,
+      "objects": 4,
+      "mode": "Nearby galaxies",
+      "backend": "software",
+      "body": null,
+      "placeMode": false,
+      "journey": false,
+      "meanDraw": 7.358823529444635
+    },
+    {
+      "frames": 19,
+      "lastDraw": 4.3999999994412065,
+      "objects": 2,
+      "mode": "Observable universe",
+      "backend": "software",
+      "body": null,
+      "placeMode": false,
+      "journey": false,
+      "meanDraw": 7.0842105263452
+    }
+  ],
+  "body": {
+    "frames": 25,
+    "lastDraw": 16,
+    "objects": 9,
+    "mode": "Solar system",
+    "backend": "software",
+    "body": "Mars",
+    "placeMode": false,
+    "journey": false,
+    "meanDraw": 6.956000000014901
+  },
+  "checks": [
+    "country selection",
+    "year selection",
+    "failed source retains archive",
+    "all six scales",
+    "keyboard rotation",
+    "illustrative scenery toggle",
+    "idle suspension",
+    "mobile width",
+    "close and no JavaScript exceptions"
+  ]
+}

@@ -1,0 +1,6 @@
+project_id = "bh-world-engine"
+[functions.collect-world]
+verify_jwt = false
+
+[functions.collect-reality]
+verify_jwt = false

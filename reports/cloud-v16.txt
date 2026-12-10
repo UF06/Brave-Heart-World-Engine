@@ -1,0 +1,11 @@
+
+> bh-world-engine@16.0.0 verify:cloud
+> node --env-file-if-exists=.env scripts/verify-cloud.mjs
+
+.env not found. Continuing without it.
+{
+  "database": "not_configured",
+  "expectedCollectors": 14,
+  "ready": false
+}
+Read-only RPC verification; scheduler, live ingestion, permissions and public hosting must be checked separately.

@@ -1,0 +1,53 @@
+{
+  "mode": "isolated Chromium camera flight",
+  "zoom": {
+    "Kenya": {
+      "mode": "Software sphere",
+      "frames": 43,
+      "samples": 43,
+      "meanMs": 21.009302325576524,
+      "p95Ms": 27.5,
+      "world": 0,
+      "zoom": 7.307667480923121,
+      "targetZoom": 7.307667480923121,
+      "flight": false,
+      "scene": {
+        "samples": 43,
+        "meanMs": 21.009302325576524,
+        "p95Ms": 27.5
+      }
+    },
+    "Kazakhstan": {
+      "mode": "Software sphere",
+      "frames": 77,
+      "samples": 77,
+      "meanMs": 24.067532467522792,
+      "p95Ms": 36.09999999997672,
+      "world": 0,
+      "zoom": 2.9657912386311738,
+      "targetZoom": 2.9657912386311738,
+      "flight": false,
+      "scene": {
+        "samples": 77,
+        "meanMs": 24.067532467522792,
+        "p95Ms": 36.09999999997672
+      }
+    },
+    "Rwanda": {
+      "mode": "Software sphere",
+      "frames": 111,
+      "samples": 111,
+      "meanMs": 25.39909909909637,
+      "p95Ms": 39.699999999953434,
+      "world": 0,
+      "zoom": 30.84340589093541,
+      "targetZoom": 30.84340589093541,
+      "flight": false,
+      "scene": {
+        "samples": 111,
+        "meanMs": 25.39909909909637,
+        "p95Ms": 39.699999999953434
+      }
+    }
+  }
+}

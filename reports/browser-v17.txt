@@ -1,0 +1,21 @@
+Earth, search and city checked
+Cosmic search and sound checked
+{
+  "mode": "isolated Chromium / software rendering; upstream unavailable fixtures",
+  "indexed": 702,
+  "country_zoom": 7.307667480923121,
+  "audio_context_enabled": true,
+  "checks": [
+    "evidence and layers toggles",
+    "visible refresh",
+    "universal search",
+    "country approach",
+    "place to city handoff",
+    "fictional district",
+    "cosmic routes",
+    "astronomy route",
+    "sound opt-in",
+    "16 destination portal and desktop/mobile dialog smoke checks",
+    "no page errors"
+  ]
+}

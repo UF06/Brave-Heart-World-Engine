@@ -1,0 +1,65 @@
+{
+  "browser": "Chromium isolated harness; software renderer; reduced motion; bundled data with 503 network fixtures",
+  "metrics_note": "JavaScript draw time per scene including first render; excludes browser paint and presentation. Not FPS or GPU benchmarking.",
+  "samples": [
+    {
+      "world": "Earth",
+      "mode": "Software sphere",
+      "new_frames": 14,
+      "scene_mean_ms": 28.36,
+      "scene_p95_ms": 108.3,
+      "samples": 18
+    },
+    {
+      "world": "Universe",
+      "mode": "Software 3D mesh",
+      "new_frames": 14,
+      "scene_mean_ms": 15.59,
+      "scene_p95_ms": 28.6,
+      "samples": 15
+    },
+    {
+      "world": "Economy",
+      "mode": "Software 3D mesh",
+      "new_frames": 14,
+      "scene_mean_ms": 2.91,
+      "scene_p95_ms": 4.5,
+      "samples": 15
+    },
+    {
+      "world": "Living",
+      "mode": "Software 3D mesh",
+      "new_frames": 14,
+      "scene_mean_ms": 4.63,
+      "scene_p95_ms": 8.4,
+      "samples": 15
+    },
+    {
+      "world": "Observatory",
+      "mode": "Software sphere",
+      "new_frames": 14,
+      "scene_mean_ms": 21.47,
+      "scene_p95_ms": 31,
+      "samples": 15
+    },
+    {
+      "world": "Connected",
+      "mode": "Software 3D mesh",
+      "new_frames": 14,
+      "scene_mean_ms": 1.1,
+      "scene_p95_ms": 1.4,
+      "samples": 15
+    }
+  ],
+  "assertions": [
+    "keyboard rotation",
+    "data table",
+    "portal search",
+    "14 destinations at desktop and mobile",
+    "dialog accessible labels",
+    "no horizontal document overflow",
+    "idle rendering suspension",
+    "refresh source failure",
+    "no JS exceptions"
+  ]
+}

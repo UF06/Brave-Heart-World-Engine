@@ -1,0 +1,13 @@
+{
+  "mode": "isolated Chromium with unavailable-source fixtures; browser storage fallback only if unavailable on about:blank",
+  "checks": [
+    "news and media separated",
+    "local browser diagnostics",
+    "widget editor add save",
+    "workspace persistence",
+    "refresh failure state",
+    "return to V17 worlds",
+    "mobile overflow",
+    "no JS exceptions"
+  ]
+}

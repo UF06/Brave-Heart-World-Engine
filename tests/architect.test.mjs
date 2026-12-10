@@ -1,0 +1,11 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';
+import {architectCamera,cameraJourney,shadeFace,architecture,placeLabel,qualityBudget} from '../public/architect-core.js';
+import {worlds,buildCivilization} from '../public/civilization-core.js';
+import {references} from '../lib/knowledge.mjs';
+test('all worlds have distinct defined camera presets and finite architecture',()=>{for(const world of Object.keys(worlds)){const c=architectCamera(world);assert(c.zoom>0);const before=buildCivilization(world,[{title:'test fixture',value:12}]);const after=architecture(world,before);assert(after.triangles.length>before.triangles.length);assert.equal(after.labels,before.labels);assert(after.triangles.every(t=>t.p.flat().every(Number.isFinite)));}});
+test('decorative geometry never invents records',()=>{for(const world of Object.keys(worlds))assert.equal(architecture(world,buildCivilization(world,[])).labels.length,0);});
+test('journey interpolates zoom logarithmically and shortest yaw path',()=>{const a={yaw:3.1,pitch:0,zoom:1,target:[0,0,0]},b={yaw:-3.1,pitch:1,zoom:4,target:[1,2,3]};const m=cameraJourney(a,b,.5);assert(Math.abs(m.yaw-Math.PI)<1e-9);assert.equal(m.zoom,2);assert.deepEqual(m.target,[.5,1,1.5]);assert.equal(cameraJourney(a,b,0).zoom,1);assert.equal(cameraJourney(a,b,1).zoom,4);});
+test('label placement remains in bounds',()=>{for(const p of [{x:-200,y:-100},{x:900,y:900},{x:100,y:200}]){const a=placeLabel(p,390,410);assert(a.x>=8&&a.x+190<=382);assert(a.y>=8&&a.y+84<=402);}});
+test('quality control bounds pixel budgets',()=>{assert.equal(qualityBudget(800,600,3,'low'),1);assert.equal(qualityBudget(600,500,3,'high'),2);assert(qualityBudget(1440,900,3)<=1.5);});
+test('lighting stays finite and bounded',()=>{for(const n of [[0,1,0],[1,0,0],[0,0,1]])for(const d of [-2,0,2])assert(shadeFace(n,.5,d)>0&&shadeFace(n,.5,d)<=1.18);});
+test('new heritage entries include official URLs and clearly labeled inscription years',()=>{const r=references.filter(x=>x.detail.startsWith('UNESCO World Heritage inscription:')&&x.detail.includes('not the date of construction'));assert.equal(r.length,18);assert.equal(new Set(r.map(x=>x.country)).size,6);assert(r.every(x=>x.source.startsWith('https://whc.unesco.org/en/list/')&&/^\d{4}$/.test(x.date)));});
