@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "builds": [
+    { "src": "server.mjs", "use": "@vercel/node", "config": { "includeFiles": ["public/**", "lib/**", "supabase/functions/_shared/**"], "maxDuration": 60 } }
+  ],
+  "routes": [ { "src": "/(.*)", "dest": "/server.mjs" } ]
+}

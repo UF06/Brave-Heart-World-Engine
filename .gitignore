@@ -5,3 +5,5 @@ node_modules/
 *.sqlite*
 
 !.env.example
+
+.vercel/
