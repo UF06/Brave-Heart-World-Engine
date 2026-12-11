@@ -1,0 +1,11 @@
+{
+  "mode": "isolated Chromium; real bundled catalogue and references, unavailable-source fixtures, software canvas",
+  "checks": [
+    "all 11 domains",
+    "country selection",
+    "reference evidence",
+    "keyboard rotation",
+    "mobile overflow",
+    "no JS exceptions"
+  ]
+}

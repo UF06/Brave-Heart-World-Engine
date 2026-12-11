@@ -1,0 +1,5 @@
+runtime
+*.sqlite*
+.git
+node_modules
+.env*

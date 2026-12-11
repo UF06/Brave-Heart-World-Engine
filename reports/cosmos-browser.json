@@ -1,0 +1,52 @@
+{
+  "mode": "isolated Chromium software canvas, reduced motion, network unavailable fixtures",
+  "scales": [
+    {
+      "frames": 9,
+      "lastDraw": 10.5,
+      "objects": 135,
+      "mode": "Earth data"
+    },
+    {
+      "frames": 11,
+      "lastDraw": 1.6000000000931323,
+      "objects": 9,
+      "mode": "Solar system"
+    },
+    {
+      "frames": 13,
+      "lastDraw": 1.1000000000931323,
+      "objects": 5,
+      "mode": "Stellar space"
+    },
+    {
+      "frames": 15,
+      "lastDraw": 10.400000000372529,
+      "objects": 3,
+      "mode": "Milky Way"
+    },
+    {
+      "frames": 17,
+      "lastDraw": 4.7000000001862645,
+      "objects": 4,
+      "mode": "Nearby galaxies"
+    },
+    {
+      "frames": 19,
+      "lastDraw": 4.7000000001862645,
+      "objects": 2,
+      "mode": "Observable universe"
+    }
+  ],
+  "checks": [
+    "country selection",
+    "year selection",
+    "failed source retains archive",
+    "all six scales",
+    "keyboard rotation",
+    "illustrative scenery toggle",
+    "idle suspension",
+    "mobile width",
+    "close and no JavaScript exceptions"
+  ]
+}

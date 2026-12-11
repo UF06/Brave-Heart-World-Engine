@@ -1,0 +1,31 @@
+{
+  "mode": "isolated Chromium, software perspective rendering, failed external source fixture, fictional demo",
+  "checks": [
+    "all city controls",
+    "failed live request no invented data",
+    "fictional labels",
+    "building focus",
+    "low altitude view",
+    "keyboard movement",
+    "idle suspension",
+    "previous scene retained",
+    "mobile width",
+    "Cosmos geographic handoff",
+    "no JavaScript errors"
+  ],
+  "metrics": {
+    "frames": 7,
+    "drawMs": 2.400000000372529,
+    "buildings": 48,
+    "fictional": true,
+    "journey": false,
+    "camera": {
+      "x": 0,
+      "z": 0,
+      "yaw": -0.52,
+      "pitch": 0.76,
+      "distance": 750,
+      "targetHeight": 0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+/ 200 
+/api/health 200 {"version":"20.0.0","service":"running","database":"not_configured","ready":false,"expectedCollectors":14,"registeredCollectors":null}
+/api/knowledge/catalog 200 {"domains":11,"countries":249}
+/api/atlas/catalog 200 {"indicators":62,"countries":249}
+/api/knowledge/records?domain=unknown 400 
+/api/knowledge/records?domain=finance 503 {"error":"Provider unavailable or busy; retry later. No substitute records invented."}
+/api/knowledge/records?domain=innovation 503 {"error":"Provider unavailable or busy; retry later. No substitute records invented."}
+/api/atlas/profile?country=RWA&group=Education%20detail 503 {"error":"Source unavailable or invalid. No replacement values have been invented."}
+/api/knowledge/records?domain=education&country=RWA 503 {"error":"Provider unavailable or busy; retry later. No substitute records invented."}

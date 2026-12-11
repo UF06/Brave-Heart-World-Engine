@@ -1,0 +1,730 @@
+
+> bh-world-engine@15.0.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: curated calendar has unique IDs and dated source provenance
+ok 1 - curated calendar has unique IDs and dated source provenance
+  ---
+  duration_ms: 1.396286
+  type: 'test'
+  ...
+# Subtest: UTC conversion crosses dates and honors Kigali and DST
+ok 2 - UTC conversion crosses dates and honors Kigali and DST
+  ---
+  duration_ms: 18.829255
+  type: 'test'
+  ...
+# Subtest: published peak nights remain date-only
+ok 3 - published peak nights remain date-only
+  ---
+  duration_ms: 1.297918
+  type: 'test'
+  ...
+# Subtest: calendar exports timed and all-day entries separately
+ok 4 - calendar exports timed and all-day entries separately
+  ---
+  duration_ms: 0.408604
+  type: 'test'
+  ...
+# Subtest: solar altitude approximates equatorial equinox noon and midnight
+ok 5 - solar altitude approximates equatorial equinox noon and midnight
+  ---
+  duration_ms: 0.229484
+  type: 'test'
+  ...
+# Subtest: night planner handles polar summer and polar winter
+ok 6 - night planner handles polar summer and polar winter
+  ---
+  duration_ms: 109.125508
+  type: 'test'
+  ...
+# Subtest: night planner honors 23/25 hour DST days
+ok 7 - night planner honors 23/25 hour DST days
+  ---
+  duration_ms: 69.857606
+  type: 'test'
+  ...
+# Subtest: USNO normalization rejects errors, impossible dates and duplicates
+ok 8 - USNO normalization rejects errors, impossible dates and duplicates
+  ---
+  duration_ms: 0.921393
+  type: 'test'
+  ...
+# Subtest: lunar API caches validated provider response, no persistence claim
+ok 9 - lunar API caches validated provider response, no persistence claim
+  ---
+  duration_ms: 7.515362
+  type: 'test'
+  ...
+# Subtest: astronomy routes, calendar assets and portal entry served
+ok 10 - astronomy routes, calendar assets and portal entry served
+  ---
+  duration_ms: 65.383299
+  type: 'test'
+  ...
+# Subtest: nominal radiant estimates and dark-window intersection
+ok 11 - nominal radiant estimates and dark-window intersection
+  ---
+  duration_ms: 10.076726
+  type: 'test'
+  ...
+# Subtest: JPL Earth-Moon barycenter position at J2000 matches reference geometry
+ok 12 - JPL Earth-Moon barycenter position at J2000 matches reference geometry
+  ---
+  duration_ms: 1.862346
+  type: 'test'
+  ...
+# Subtest: All eight orbits are finite; range bounds and name validation
+ok 13 - All eight orbits are finite; range bounds and name validation
+  ---
+  duration_ms: 1.042645
+  type: 'test'
+  ...
+# Subtest: Horizontal geometry: equatorial transit and opposite horizon
+ok 14 - Horizontal geometry: equatorial transit and opposite horizon
+  ---
+  duration_ms: 0.385378
+  type: 'test'
+  ...
+# Subtest: Precession identity at J2000 and angular distance
+ok 15 - Precession identity at J2000 and angular distance
+  ---
+  duration_ms: 0.358217
+  type: 'test'
+  ...
+# Subtest: Calculated sky contains 20 reference stars and eight solar-system objects
+ok 16 - Calculated sky contains 20 reference stars and eight solar-system objects
+  ---
+  duration_ms: 1.608705
+  type: 'test'
+  ...
+# Subtest: Worldwide sky stays finite at poles and date line
+ok 17 - Worldwide sky stays finite at poles and date line
+  ---
+  duration_ms: 2.629457
+  type: 'test'
+  ...
+# Subtest: CAD predictions preserve TDB and uncertainty, reject malformed records
+ok 18 - CAD predictions preserve TDB and uncertainty, reject malformed records
+  ---
+  duration_ms: 1.426051
+  type: 'test'
+  ...
+# Subtest: CAD adapter validates dates, hashes exact bytes and caches bounded response
+ok 19 - CAD adapter validates dates, hashes exact bytes and caches bounded response
+  ---
+  duration_ms: 29.244099
+  type: 'test'
+  ...
+# Subtest: CAD unavailable source never substitutes fake data
+ok 20 - CAD unavailable source never substitutes fake data
+  ---
+  duration_ms: 1.026541
+  type: 'test'
+  ...
+# Subtest: V11 local HTTP exposes Celestia modules and validates API queries
+ok 21 - V11 local HTTP exposes Celestia modules and validates API queries
+  ---
+  duration_ms: 64.289694
+  type: 'test'
+  ...
+# Subtest: strict coordinates and bounded fixed provider query
+ok 22 - strict coordinates and bounded fixed provider query
+  ---
+  duration_ms: 2.108916
+  type: 'test'
+  ...
+# Subtest: height provenance never treats inferred or default height as measured
+ok 23 - height provenance never treats inferred or default height as measured
+  ---
+  duration_ms: 0.491678
+  type: 'test'
+  ...
+# Subtest: normalization preserves geometry and source dates, rejects invalid/duplicate ways
+ok 24 - normalization preserves geometry and source dates, rejects invalid/duplicate ways
+  ---
+  duration_ms: 1.171889
+  type: 'test'
+  ...
+# Subtest: longitude wrap and geometry area
+ok 25 - longitude wrap and geometry area
+  ---
+  duration_ms: 0.232369
+  type: 'test'
+  ...
+# Subtest: extruded walls and roof use real XYZ geometry
+ok 26 - extruded walls and roof use real XYZ geometry
+  ---
+  duration_ms: 0.386691
+  type: 'test'
+  ...
+# Subtest: perspective and camera flight endpoints
+ok 27 - perspective and camera flight endpoints
+  ---
+  duration_ms: 0.438258
+  type: 'test'
+  ...
+# Subtest: fictional demo is explicitly isolated from real data
+ok 28 - fictional demo is explicitly isolated from real data
+  ---
+  duration_ms: 0.554823
+  type: 'test'
+  ...
+# Subtest: provider failures never fabricate geometry; successful test response is hashed and cached
+ok 29 - provider failures never fabricate geometry; successful test response is hashed and cached
+  ---
+  duration_ms: 26.67302
+  type: 'test'
+  ...
+# Subtest: worldwide directory has 249 distinct ISO territory entries and no Rwanda-only collector
+ok 30 - worldwide directory has 249 distinct ISO territory entries and no Rwanda-only collector
+  ---
+  duration_ms: 2.819332
+  type: 'test'
+  ...
+# Subtest: GBIF worldwide facet, global total and countries across continents; omissions not manufactured
+ok 31 - GBIF worldwide facet, global total and countries across continents; omissions not manufactured
+  ---
+  duration_ms: 0.523686
+  type: 'test'
+  ...
+# Subtest: GBIF invalid, duplicate and inconsistent facets are rejected
+ok 32 - GBIF invalid, duplicate and inconsistent facets are rejected
+  ---
+  duration_ms: 0.380051
+  type: 'test'
+  ...
+# Subtest: World Bank country records exclude regional aggregates and unknown publication time remains null
+ok 33 - World Bank country records exclude regional aggregates and unknown publication time remains null
+  ---
+  duration_ms: 0.305829
+  type: 'test'
+  ...
+# Subtest: earthquake distinguishes actual event time and provider revision; no invented publication time
+ok 34 - earthquake distinguishes actual event time and provider revision; no invented publication time
+  ---
+  duration_ms: 0.259659
+  type: 'test'
+  ...
+# Subtest: collector sends leased atomic success with provenance and hashes
+ok 35 - collector sends leased atomic success with provenance and hashes
+  ---
+  duration_ms: 36.362425
+  type: 'test'
+  ...
+# Subtest: no lease means no upstream call; failure does not manufacture observations
+ok 36 - no lease means no upstream call; failure does not manufacture observations
+  ---
+  duration_ms: 0.808664
+  type: 'test'
+  ...
+# Subtest: scheduler selects at most three due unleased jobs
+ok 37 - scheduler selects at most three due unleased jobs
+  ---
+  duration_ms: 1.504478
+  type: 'test'
+  ...
+# Subtest: REST adapter sends server-only key and fails closed on database rejection
+ok 38 - REST adapter sends server-only key and fails closed on database rejection
+  ---
+  duration_ms: 2.906533
+  type: 'test'
+  ...
+# Subtest: global GBIF cached country result has source and collection time; missing country not returned as zero
+ok 39 - global GBIF cached country result has source and collection time; missing country not returned as zero
+  ---
+  duration_ms: 1.424188
+  type: 'test'
+  ...
+# Subtest: bounded payload read rejects oversized response
+ok 40 - bounded payload read rejects oversized response
+  ---
+  duration_ms: 1.05243
+  type: 'test'
+  ...
+# Subtest: SQL explicitly restricts each write RPC and enables RLS (static check, not DB execution)
+ok 41 - SQL explicitly restricts each write RPC and enables RLS (static check, not DB execution)
+  ---
+  duration_ms: 0.725789
+  type: 'test'
+  ...
+# Subtest: 142 distinct country records and 1704 dated observations
+ok 42 - 142 distinct country records and 1704 dated observations
+  ---
+  duration_ms: 5.266586
+  type: 'test'
+  ...
+# Subtest: Rwanda and both Koreas have independent historical data
+ok 43 - Rwanda and both Koreas have independent historical data
+  ---
+  duration_ms: 0.283325
+  type: 'test'
+  ...
+# Subtest: geographic coordinates in valid ranges
+ok 44 - geographic coordinates in valid ranges
+  ---
+  duration_ms: 0.364938
+  type: 'test'
+  ...
+# Subtest: USGS endpoint is fixed
+ok 45 - USGS endpoint is fixed
+  ---
+  duration_ms: 0.404077
+  type: 'test'
+  ...
+# Subtest: World Bank queries allow only supported country codes and indicators
+ok 46 - World Bank queries allow only supported country codes and indicators
+  ---
+  duration_ms: 0.63287
+  type: 'test'
+  ...
+# Subtest: global and quake query allowlists
+ok 47 - global and quake query allowlists
+  ---
+  duration_ms: 0.406049
+  type: 'test'
+  ...
+# Subtest: source success and caching, with a synthetic test fixture only
+ok 48 - source success and caching, with a synthetic test fixture only
+  ---
+  duration_ms: 0.734834
+  type: 'test'
+  ...
+# Subtest: source errors and malformed payloads fail closed
+ok 49 - source errors and malformed payloads fail closed
+  ---
+  duration_ms: 0.48633
+  type: 'test'
+  ...
+# Subtest: additional scientific endpoints have fixed hosts and validated queries
+ok 50 - additional scientific endpoints have fixed hosts and validated queries
+  ---
+  duration_ms: 0.539429
+  type: 'test'
+  ...
+# Subtest: GBIF count and exoplanet rows validated
+ok 51 - GBIF count and exoplanet rows validated
+  ---
+  duration_ms: 0.810637
+  type: 'test'
+  ...
+# Subtest: invalid additional scientific payload is rejected
+ok 52 - invalid additional scientific payload is rejected
+  ---
+  duration_ms: 0.365569
+  type: 'test'
+  ...
+# Subtest: reference coordinates preserve radius and rotate in depth
+ok 53 - reference coordinates preserve radius and rotate in depth
+  ---
+  duration_ms: 1.156747
+  type: 'test'
+  ...
+# Subtest: Earth records omit missing values and preserve source year
+ok 54 - Earth records omit missing values and preserve source year
+  ---
+  duration_ms: 0.493201
+  type: 'test'
+  ...
+# Subtest: online records retain observation year, units and stale state
+ok 55 - online records retain observation year, units and stale state
+  ---
+  duration_ms: 0.28661
+  type: 'test'
+  ...
+# Subtest: solar geometry uses dated JPL model and includes eight planets
+ok 56 - solar geometry uses dated JPL model and includes eight planets
+  ---
+  duration_ms: 0.997217
+  type: 'test'
+  ...
+# Subtest: stellar atlas records actual selected distances and sourced coordinates
+ok 57 - stellar atlas records actual selected distances and sourced coordinates
+  ---
+  duration_ms: 0.352278
+  type: 'test'
+  ...
+# Subtest: galaxy and cosmology scales distinguish references and estimates
+ok 58 - galaxy and cosmology scales distinguish references and estimates
+  ---
+  duration_ms: 0.315123
+  type: 'test'
+  ...
+# Subtest: procedural particles have no scientific IDs and bounded deterministic geometry
+ok 59 - procedural particles have no scientific IDs and bounded deterministic geometry
+  ---
+  duration_ms: 1.64577
+  type: 'test'
+  ...
+# (node:16690) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: all eleven sources collect and persist across restart; repeats do not duplicate keys
+ok 60 - all eleven sources collect and persist across restart; repeats do not duplicate keys
+  ---
+  duration_ms: 45.458289
+  type: 'test'
+  ...
+# Subtest: new source revisions update existing earthquake keys; older revision cannot overwrite archive
+ok 61 - new source revisions update existing earthquake keys; older revision cannot overwrite archive
+  ---
+  duration_ms: 7.185346
+  type: 'test'
+  ...
+# Subtest: failed refresh retains prior snapshot, marks stale and backs off
+ok 62 - failed refresh retains prior snapshot, marks stale and backs off
+  ---
+  duration_ms: 6.715821
+  type: 'test'
+  ...
+# Subtest: malformed, future-dated and partial records rejected, unsupported archive denied
+ok 63 - malformed, future-dated and partial records rejected, unsupported archive denied
+  ---
+  duration_ms: 0.918138
+  type: 'test'
+  ...
+# Subtest: concurrent ticks do not overlap; unchanged source response does not add snapshot
+ok 64 - concurrent ticks do not overlap; unchanged source response does not add snapshot
+  ---
+  duration_ms: 6.045265
+  type: 'test'
+  ...
+# Subtest: GIBS dated imagery validates dates, allowlisted layers, fixed host and bounds
+ok 65 - GIBS dated imagery validates dates, allowlisted layers, fixed host and bounds
+  ---
+  duration_ms: 1.807373
+  type: 'test'
+  ...
+# Subtest: Open-Meteo disabled by default, coordinate bounds and 49 terrain points
+ok 66 - Open-Meteo disabled by default, coordinate bounds and 49 terrain points
+  ---
+  duration_ms: 1.128084
+  type: 'test'
+  ...
+# Subtest: elevation nulls are preserved and incomplete grids rejected
+ok 67 - elevation nulls are preserved and incomplete grids rejected
+  ---
+  duration_ms: 0.645599
+  type: 'test'
+  ...
+# Subtest: weather estimates preserve missing values and model time
+ok 68 - weather estimates preserve missing values and model time
+  ---
+  duration_ms: 0.438979
+  type: 'test'
+  ...
+# Subtest: NOAA modern and legacy records normalize without invented timestamps
+ok 69 - NOAA modern and legacy records normalize without invented timestamps
+  ---
+  duration_ms: 0.807872
+  type: 'test'
+  ...
+# Subtest: on-demand provider passport hashes exact bytes and reports unavailable source
+ok 70 - on-demand provider passport hashes exact bytes and reports unavailable source
+  ---
+  duration_ms: 6.671995
+  type: 'test'
+  ...
+# Subtest: satellite validation rejects XML errors and preserves requested date
+ok 71 - satellite validation rejects XML errors and preserves requested date
+  ---
+  duration_ms: 2.750128
+  type: 'test'
+  ...
+# Subtest: Infinity page and API guards work offline
+ok 72 - Infinity page and API guards work offline
+  ---
+  duration_ms: 52.890415
+  type: 'test'
+  ...
+# Subtest: marine forecast keeps missing values and refuses empty series
+ok 73 - marine forecast keeps missing values and refuses empty series
+  ---
+  duration_ms: 0.724698
+  type: 'test'
+  ...
+# Subtest: keyword search is Unicode-aware, bounded, and deterministic
+ok 74 - keyword search is Unicode-aware, bounded, and deterministic
+  ---
+  duration_ms: 8.295472
+  type: 'test'
+  ...
+# Subtest: relationship edges report shared terms, never corroboration
+ok 75 - relationship edges report shared terms, never corroboration
+  ---
+  duration_ms: 0.421512
+  type: 'test'
+  ...
+# Subtest: historical comparisons preserve real bundled values and unknown collection date
+ok 76 - historical comparisons preserve real bundled values and unknown collection date
+  ---
+  duration_ms: 4.198943
+  type: 'test'
+  ...
+# Subtest: offline research does not invent cloud data
+ok 77 - offline research does not invent cloud data
+  ---
+  duration_ms: 0.791649
+  type: 'test'
+  ...
+# Subtest: bounded archive search deduplicates pages and keeps country observations separate
+ok 78 - bounded archive search deduplicates pages and keeps country observations separate
+  ---
+  duration_ms: 0.617137
+  type: 'test'
+  ...
+# Subtest: failed cloud reads remain explicit and preserve surviving evidence
+ok 79 - failed cloud reads remain explicit and preserve surviving evidence
+  ---
+  duration_ms: 0.587441
+  type: 'test'
+  ...
+# Subtest: Nexus HTTP validates country and query, works without database or paid AI
+ok 80 - Nexus HTTP validates country and query, works without database or paid AI
+  ---
+  duration_ms: 37.362927
+  type: 'test'
+  ...
+# Subtest: distance correctly handles the antimeridian and antipodes
+ok 81 - distance correctly handles the antimeridian and antipodes
+  ---
+  duration_ms: 0.811298
+  type: 'test'
+  ...
+# Subtest: regional query rejects bad coordinates, radius and country
+ok 82 - regional query rejects bad coordinates, radius and country
+  ---
+  duration_ms: 1.146101
+  type: 'test'
+  ...
+# Subtest: nearby uses reported points, not publisher country or missing coordinates
+ok 83 - nearby uses reported points, not publisher country or missing coordinates
+  ---
+  duration_ms: 0.332169
+  type: 'test'
+  ...
+# Subtest: freshness separates error, stale and never collected
+ok 84 - freshness separates error, stale and never collected
+  ---
+  duration_ms: 0.629595
+  type: 'test'
+  ...
+# Subtest: unconfigured cloud shows no fabricated records
+ok 85 - unconfigured cloud shows no fabricated records
+  ---
+  duration_ms: 0.276445
+  type: 'test'
+  ...
+# Subtest: partial cloud failures preserve supported events and national context
+ok 86 - partial cloud failures preserve supported events and national context
+  ---
+  duration_ms: 7.574691
+  type: 'test'
+  ...
+# Subtest: satellite archive strips image and confirms database receipt only
+ok 87 - satellite archive strips image and confirms database receipt only
+  ---
+  duration_ms: 0.765099
+  type: 'test'
+  ...
+# Subtest: bundled timezone directory has traceable coordinates and unique identifiers
+ok 88 - bundled timezone directory has traceable coordinates and unique identifiers
+  ---
+  duration_ms: 8.019208
+  type: 'test'
+  ...
+# Subtest: Omnis route and interface assets are served locally
+ok 89 - Omnis route and interface assets are served locally
+  ---
+  duration_ms: 33.631495
+  type: 'test'
+  ...
+# Subtest: GDELT worldwide selected topics, no country restriction, bounded collection
+ok 90 - GDELT worldwide selected topics, no country restriction, bounded collection
+  ---
+  duration_ms: 0.921844
+  type: 'test'
+  ...
+# Subtest: news metadata separates indexed time, event time, publication, and publisher geography
+ok 91 - news metadata separates indexed time, event time, publication, and publisher geography
+  ---
+  duration_ms: 0.800772
+  type: 'test'
+  ...
+# Subtest: bad dates, bad links and duplicates are not persisted
+ok 92 - bad dates, bad links and duplicates are not persisted
+  ---
+  duration_ms: 0.539821
+  type: 'test'
+  ...
+# Subtest: news collector archives URL hash, content hash, source snapshot, and collection time
+ok 93 - news collector archives URL hash, content hash, source snapshot, and collection time
+  ---
+  duration_ms: 13.609013
+  type: 'test'
+  ...
+# Subtest: scheduler prioritizes oldest due sources
+ok 94 - scheduler prioritizes oldest due sources
+  ---
+  duration_ms: 0.665379
+  type: 'test'
+  ...
+# Subtest: additive Pulse SQL restricts read RPC and includes correct source
+ok 95 - additive Pulse SQL restricts read RPC and includes correct source
+  ---
+  duration_ms: 0.370706
+  type: 'test'
+  ...
+# Subtest: HTTP offline application: visible refresh control, unavailable archive and cross-site refresh rejection
+ok 96 - HTTP offline application: visible refresh control, unavailable archive and cross-site refresh rejection
+  ---
+  duration_ms: 30.508717
+  type: 'test'
+  ...
+# Subtest: EONET scheduled worldwide source and migration match
+ok 97 - EONET scheduled worldwide source and migration match
+  ---
+  duration_ms: 0.916456
+  type: 'test'
+  ...
+# Subtest: EONET retains latest point date, not onset or publication time
+ok 98 - EONET retains latest point date, not onset or publication time
+  ---
+  duration_ms: 6.891135
+  type: 'test'
+  ...
+# Subtest: polygon-only records retain uncertainty and no invented coordinates
+ok 99 - polygon-only records retain uncertainty and no invented coordinates
+  ---
+  duration_ms: 0.151047
+  type: 'test'
+  ...
+# Subtest: bad response and duplicate ids rejected
+ok 100 - bad response and duplicate ids rejected
+  ---
+  duration_ms: 0.323816
+  type: 'test'
+  ...
+# Subtest: bounded limiter refuses excessive requests and resets
+ok 101 - bounded limiter refuses excessive requests and resets
+  ---
+  duration_ms: 0.228103
+  type: 'test'
+  ...
+# Subtest: memo deduplicates concurrent research and expires
+ok 102 - memo deduplicates concurrent research and expires
+  ---
+  duration_ms: 1.011328
+  type: 'test'
+  ...
+# Subtest: V7 serves historical satellite JPEG, orbital selector, and restrictive headers
+ok 103 - V7 serves historical satellite JPEG, orbital selector, and restrictive headers
+  ---
+  duration_ms: 57.177252
+  type: 'test'
+  ...
+# Subtest: economy builds twelve triangles per column and preserves selections
+ok 104 - economy builds twelve triangles per column and preserves selections
+  ---
+  duration_ms: 2.028775
+  type: 'test'
+  ...
+# Subtest: living world builds distinct sphere and branch geometry
+ok 105 - living world builds distinct sphere and branch geometry
+  ---
+  duration_ms: 5.172685
+  type: 'test'
+  ...
+# Subtest: connectivity radius encodes percentage without invented records
+ok 106 - connectivity radius encodes percentage without invented records
+  ---
+  duration_ms: 13.162168
+  type: 'test'
+  ...
+# Subtest: solar geometry contains spheres, orbital lines and selectable planet
+ok 107 - solar geometry contains spheres, orbital lines and selectable planet
+  ---
+  duration_ms: 2.609507
+  type: 'test'
+  ...
+# Subtest: perspective rotates genuine 3D points and preserves depth
+ok 108 - perspective rotates genuine 3D points and preserves depth
+  ---
+  duration_ms: 0.729735
+  type: 'test'
+  ...
+# Subtest: csv exports neutralize formula injection while retaining numeric values
+ok 109 - csv exports neutralize formula injection while retaining numeric values
+  ---
+  duration_ms: 0.225409
+  type: 'test'
+  ...
+# Subtest: database readiness reports unavailable and missing migrations without exposing credentials
+ok 110 - database readiness reports unavailable and missing migrations without exposing credentials
+  ---
+  duration_ms: 0.367271
+  type: 'test'
+  ...
+# Subtest: public shell includes keyboard view, skip link, visible refresh and portal
+ok 111 - public shell includes keyboard view, skip link, visible refresh and portal
+  ---
+  duration_ms: 7.062131
+  type: 'test'
+  ...
+# Subtest: HTTP hardening and readiness: headers, secret files, method, cross-origin refresh
+ok 112 - HTTP hardening and readiness: headers, secret files, method, cross-origin refresh
+  ---
+  duration_ms: 48.191812
+  type: 'test'
+  ...
+# Subtest: camera endpoints, shortest yaw, geographical focus
+ok 113 - camera endpoints, shortest yaw, geographical focus
+  ---
+  duration_ms: 1.966812
+  type: 'test'
+  ...
+# Subtest: geographic locations remain references, missing country values are not zero
+ok 114 - geographic locations remain references, missing country values are not zero
+  ---
+  duration_ms: 0.45997
+  type: 'test'
+  ...
+# Subtest: mesh vertices, indices, UV bounds
+ok 115 - mesh vertices, indices, UV bounds
+  ---
+  duration_ms: 10.882987
+  type: 'test'
+  ...
+# Subtest: body texture attribution is explicit
+ok 116 - body texture attribution is explicit
+  ---
+  duration_ms: 0.390606
+  type: 'test'
+  ...
+# Subtest: Gaia preserves large IDs as strings and reports derived distances
+ok 117 - Gaia preserves large IDs as strings and reports derived distances
+  ---
+  duration_ms: 0.678508
+  type: 'test'
+  ...
+# Subtest: Gaia rejects malformed coordinates, low S/N, duplicate records and blank fields
+ok 118 - Gaia rejects malformed coordinates, low S/N, duplicate records and blank fields
+  ---
+  duration_ms: 0.291007
+  type: 'test'
+  ...
+# Subtest: archived EONET points are mapped without inferring location or measurements
+ok 119 - archived EONET points are mapped without inferring location or measurements
+  ---
+  duration_ms: 0.547442
+  type: 'test'
+  ...
+1..119
+# tests 119
+# suites 0
+# pass 119
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 919.264016

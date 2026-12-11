@@ -1,0 +1,98 @@
+{
+  "mode": "isolated Chromium; WebGL software accelerator if enabled; network unavailable fixtures",
+  "scales": [
+    {
+      "frames": 37,
+      "lastDraw": 9.799999999813735,
+      "objects": 175,
+      "mode": "Earth data",
+      "backend": "software",
+      "body": null,
+      "placeMode": false,
+      "journey": false,
+      "meanDraw": 8.605405405365133
+    },
+    {
+      "frames": 39,
+      "lastDraw": 2.7000000001862645,
+      "objects": 9,
+      "mode": "Solar system",
+      "backend": "software",
+      "body": null,
+      "placeMode": false,
+      "journey": false,
+      "meanDraw": 8.341025640996985
+    },
+    {
+      "frames": 41,
+      "lastDraw": 1.300000000745058,
+      "objects": 5,
+      "mode": "Stellar space",
+      "backend": "software",
+      "body": null,
+      "placeMode": false,
+      "journey": false,
+      "meanDraw": 8.014634146332376
+    },
+    {
+      "frames": 43,
+      "lastDraw": 28.700000000186265,
+      "objects": 3,
+      "mode": "Milky Way",
+      "backend": "software",
+      "body": null,
+      "placeMode": false,
+      "journey": false,
+      "meanDraw": 9.341860465098952
+    },
+    {
+      "frames": 45,
+      "lastDraw": 11.899999999441206,
+      "objects": 4,
+      "mode": "Nearby galaxies",
+      "backend": "software",
+      "body": null,
+      "placeMode": false,
+      "journey": false,
+      "meanDraw": 9.31111111106972
+    },
+    {
+      "frames": 47,
+      "lastDraw": 5.7999999998137355,
+      "objects": 2,
+      "mode": "Observable universe",
+      "backend": "software",
+      "body": null,
+      "placeMode": false,
+      "journey": false,
+      "meanDraw": 9.227659574412602
+    }
+  ],
+  "body": {
+    "frames": 201,
+    "lastDraw": 1,
+    "objects": 9,
+    "mode": "Solar system",
+    "backend": "software",
+    "body": "Mars",
+    "placeMode": false,
+    "journey": false,
+    "meanDraw": 10.204477611919911
+  },
+  "checks": [
+    "country selection",
+    "year selection",
+    "failed source retains archive",
+    "all six scales",
+    "keyboard rotation",
+    "illustrative scenery toggle",
+    "idle suspension",
+    "mobile width",
+    "close and no JavaScript exceptions",
+    "Kigali reference search",
+    "camera arrival",
+    "Mars and Saturn body closeups",
+    "Gaia failure retains references",
+    "EONET failure retains previous layer"
+  ]
+}
