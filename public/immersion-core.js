@@ -1,5 +1,8 @@
 export const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 export const radians=Math.PI/180;
+// Historical Blue Marble is not a street map. Keep a usable regional view.
+export const EARTH_CONTEXT_MAX_ZOOM=8;
+export const contextZoom=v=>clamp(v,.65,EARTH_CONTEXT_MAX_ZOOM);
 export function angularDistance(lat,lon,otherLat,otherLon){const a=lat*radians,b=otherLat*radians,d=(otherLon-lon)*radians;return Math.acos(clamp(Math.sin(a)*Math.sin(b)+Math.cos(a)*Math.cos(b)*Math.cos(d),-1,1));}
 // Frame the whole generalized outline, including outlying islands. Never assert a legal border.
 export function countryZoom(c,rings){if(!c||!rings?.length)return 2.5;let extent=0;for(const ring of rings)for(const [lon,lat] of ring)extent=Math.max(extent,angularDistance(c.lat,c.lon,lat,lon));return clamp(.72/Math.max(.012,extent),1.25,60);}
